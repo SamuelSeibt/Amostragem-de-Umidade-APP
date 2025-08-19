@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Histórico</title>
+</head>
+<body>
+    <h1>Histórico de Planos</h1>
+    <ul>
+    {% for plano in planos %}
+        <li>{{plano[1]}} - Média: {{plano[2]}}
+            <a href="/relatorio/{{plano[0]}}">Ver Relatório</a>
+            <a href="/excluir/{{plano[0]}}">Excluir</a>
+        </li>
+    {% endfor %}
+    </ul>
+    <a href="/">Voltar</a>
+</body>
+</html>

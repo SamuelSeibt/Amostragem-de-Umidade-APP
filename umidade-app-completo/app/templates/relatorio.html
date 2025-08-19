@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Relatório</title>
+</head>
+<body>
+    <h1>Relatório do Plano: {{ plano[0] }}</h1>
+    <h2>Amostras:</h2>
+    <ul>
+        {% for valor in amostras %}
+            <li>{{valor}}</li>
+        {% endfor %}
+    </ul>
+    <h3>Média: {{ plano[1] }}</h3>
+    <a href="/historico">Voltar ao Histórico</a>
+</body>
+</html>
